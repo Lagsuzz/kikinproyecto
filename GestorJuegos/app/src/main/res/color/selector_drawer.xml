@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Selector de colores para items del Navigation Drawer -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Color cuando el item está seleccionado -->
+    <item android:color="#3F51B5" android:state_checked="true" />
+
+    <!-- Color cuando el item está presionado -->
+    <item android:color="#3F51B5" android:state_pressed="true" />
+
+    <!-- Color por defecto -->
+    <item android:color="#757575" />
+</selector>

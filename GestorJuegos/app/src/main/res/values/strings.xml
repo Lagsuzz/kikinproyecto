@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings de la aplicación en español -->
+<resources>
+    <string name="app_name">Gestor de Videojuegos</string>
+
+    <!-- Navigation Drawer -->
+    <string name="navigation_drawer_open">Abrir menú de navegación</string>
+    <string name="navigation_drawer_close">Cerrar menú de navegación</string>
+
+    <!-- Menú -->
+    <string name="menu_inicio">Inicio</string>
+    <string name="menu_lista">Lista de Juegos</string>
+    <string name="menu_agregar">Agregar Juego</string>
+    <string name="menu_acerca">Acerca de</string>
+
+    <!-- Formulario -->
+    <string name="titulo_agregar">Agregar Nuevo Juego</string>
+    <string name="titulo_editar">Editar Juego</string>
+    <string name="hint_titulo">Título del juego</string>
+    <string name="hint_descripcion">Descripción</string>
+    <string name="label_genero">Género:</string>
+    <string name="label_plataforma">Plataforma:</string>
+    <string name="check_completado">¿Juego completado?</string>
+    <string name="check_digital">¿Es copia digital?</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_actualizar">Actualizar</string>
+    <string name="btn_cancelar">Cancelar</string>
+
+    <!-- Mensajes -->
+    <string name="mensaje_guardado">Juego guardado correctamente</string>
+    <string name="mensaje_actualizado">Juego actualizado correctamente</string>
+    <string name="mensaje_eliminado">Juego eliminado correctamente</string>
+    <string name="mensaje_error">Error al procesar la operación</string>
+    <string name="mensaje_campo_obligatorio">Este campo es obligatorio</string>
+    <string name="mensaje_lista_vacia">No hay juegos en tu inventario</string>
+
+    <!-- Diálogos -->
+    <string name="dialogo_titulo_eliminar">Eliminar juego</string>
+    <string name="dialogo_mensaje_eliminar">¿Estás seguro de eliminar este juego?</string>
+    <string name="dialogo_btn_eliminar">Eliminar</string>
+    <string name="dialogo_btn_cancelar">Cancelar</string>
+
+    <!-- Menú contextual -->
+    <string name="menu_editar">Editar</string>
+    <string name="menu_eliminar">Eliminar</string>
+
+    <!-- Opciones del menú superior -->
+    <string name="action_configuracion">Configuración</string>
+</resources>

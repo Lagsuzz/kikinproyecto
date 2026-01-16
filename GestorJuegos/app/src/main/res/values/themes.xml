@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Temas de la aplicación con Material Design -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema base con ActionBar -->
+    <style name="Theme.GestorJuegos" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+    </style>
+
+    <!-- Tema sin ActionBar (para usar Toolbar personalizado) -->
+    <style name="Theme.GestorJuegos.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Estilo para los botones primarios -->
+    <style name="BotonPrimario" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/colorPrimary</item>
+        <item name="android:textColor">@color/colorTextLight</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Estilo para los botones secundarios -->
+    <style name="BotonSecundario" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+</resources>
